@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "updated_at": "2026-12-14",
-  "last_research_run": "2026-12-14",
+  "updated_at": "2026-12-17",
+  "last_research_run": "2026-12-17",
   "decision_note": "Research Lab v2 launched: cases now feed cross-brand topic research, versioned conclusions, counter-evidence, store-format applications, learning deltas and executable experiments. First deep dive: group training productization.",
   "tracked_brands": [
     {
@@ -785,6 +785,180 @@
         }
       ],
       "last_verified": "2026-12-14"
+    },
+    {
+      "id": "casa-fortezza-nyc-2026",
+      "brand": "Casa Fortezza",
+      "city": "191 Seventh Avenue, Chelsea, New York, USA",
+      "type": "Multi-brand social fitness & hospitality house",
+      "core_model": "Dec 16 announced phased launch: PVOLVE and Garden Butcher open; Post House planned early January; Jan 9–10 grand opening.",
+      "target_members": "Urban boutique fitness consumers seeking choice, hospitality and social space.",
+      "investment_modules": [
+        "Curated independent training brands",
+        "Shared locker rooms and lounge",
+        "Partner food and beverage",
+        "Event space and content production"
+      ],
+      "service_mechanism": "Drop-in, class packs and membership; PVOLVE first class complimentary. Shared social amenities; recovery still planned.",
+      "community_mechanism": "Jan 9–10 planned free classes and partner activations; Post House founder describes documentary-style content and brand partnerships at original Sag Harbor site.",
+      "why_it_may_work": "Hypothesis: complementary specialist brands broaden demand while shared hospitality reduces friction; no cross-brand conversion data.",
+      "plus5lbs_takeaway": "Test one partner-led specialty class alongside owned core classes, shared front desk and consent-based content; track return and displacement.",
+      "avoid_copying": "Do not assume unified cross-brand membership, shared revenue or recovery already live; avoid duplicating competing classes or expensive fit-out.",
+      "investment_decision": "Build core service standards; Partner complementary training and food; Pilot curated class windows; Defer independent restaurant.",
+      "evidence_status": "Strong for phased launch (brand + trade reporting); operating results unproven.",
+      "sources": [
+        {
+          "label": "Dec 16 brand release",
+          "url": "https://www.prnewswire.com/news-releases/casa-fortezza-launches-with-a-flagship-pvolve-post-house-and-garden-butcher-introducing-a-first-of-its-kind-social-fitness-and-wellness-house-in-new-york-city-302968621.html"
+        },
+        {
+          "label": "Dec 16 trade reporting",
+          "url": "https://athletechnews.com/casa-fortezza-opens-in-nyc-with-multi-brand-fitness-house-big-ambitions/"
+        }
+      ],
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "third-space-canary-wharf-wellness-2026",
+      "brand": "Third Space Canary Wharf — Wellness Spa",
+      "city": "16–19 Canada Square, London, UK",
+      "type": "Existing club amenity reallocation / shared membership",
+      "core_model": "Replacing pool with shared-membership wellness spa; swim access at Wood Wharf five minutes away. Official page still says coming soon.",
+      "target_members": "Existing members across training preferences, including privacy-sensitive members and swimmers.",
+      "investment_modules": [
+        "Staffed recovery reception",
+        "Wet area capacity",
+        "Privacy alternatives",
+        "Cross-club access"
+      ],
+      "service_mechanism": "Planned hydropool 34 guests, sauna 20 guests, cold plunge, steam, heated loungers; existing gender-separated changing-room sauna/steam retained; sports med and separate recovery spa also listed.",
+      "community_mechanism": "GM describes shared recovery space as social; no mandatory group activity.",
+      "why_it_may_work": "Hypothesis: shared amenities may broaden use and nearby substitute pool preserves swimmer access, but displaced demand and peak waiting could reduce value.",
+      "plus5lbs_takeaway": "Measure peak occupancy, preferences, circulation and accessibility before reallocating floor; distinguish included recovery from paid clinical services.",
+      "avoid_copying": "Do not copy pool removal without substitute; no medical claims or assumed utilization; wet facilities need qualified safety and hygiene operations.",
+      "investment_decision": "Build service and capacity standards; Partner qualified health providers; Pilot low-cost recovery booking; Defer large wet fit-out until proven demand.",
+      "evidence_status": "Strong for planned design and access (official + local interview); actual opening not confirmed.",
+      "sources": [
+        {
+          "label": "Official club page",
+          "url": "https://www.thirdspace.london/clubs/canary-wharf/"
+        },
+        {
+          "label": "December local interview",
+          "url": "https://wharf-life.com/interviews/third-space-canary-wharf-to-open-wellness-spa-for-members/"
+        }
+      ],
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "lifetime-durango-2026",
+      "brand": "Life Time Durango",
+      "city": "8555 West Sunset Road, Las Vegas, USA",
+      "type": "Athletic Country Club / service discovery",
+      "core_model": "Opened Dec 14 as 200th club; December joining benefits feature starter coaching, stretch, Pilates and pickleball introductions.",
+      "target_members": "Active adults, families and professionals.",
+      "investment_modules": [
+        "Coach goal-setting",
+        "Modular service introductions",
+        "Recovery and clinic referral",
+        "Kids programming",
+        "Coworking tiers"
+      ],
+      "service_mechanism": "Six studios, six pickleball courts, licensed chiropractic clinic, recovery, open coworking and 21 rentable offices; join benefits have distinct terms.",
+      "community_mechanism": "Cross-club access, sports leagues and recurring programs; no new-club participation data.",
+      "why_it_may_work": "Hypothesis: separate introductory services lower choice barriers and give members concrete next appointments; private offices monetize optional use while open workspace is included.",
+      "plus5lbs_takeaway": "Build a first-week booking menu mapped to member goal and actual available supply, with two recommended visits rather than universal giveaways.",
+      "avoid_copying": "Do not copy suburban acreage, child care or clinic without demand, approvals and staff; do not assume all services included.",
+      "investment_decision": "Build onboarding; Pilot service menu; Partner clinical / nutrition; Defer real estate expansion.",
+      "evidence_status": "Strong for opening (official + local TV); retention or take-up unknown.",
+      "sources": [
+        {
+          "label": "Dec 14 official opening",
+          "url": "https://news.lifetime.life/2026-12-14-December-14-Marks-Life-Times-200th-Athletic-Country-Club-with-Opening-of-Life-Time-Durango-in-Las-Vegas"
+        },
+        {
+          "label": "December onboarding",
+          "url": "https://www.lifetime.life/locations/nv/durango.html"
+        },
+        {
+          "label": "Dec 14 local TV",
+          "url": "https://www.youtube.com/watch?v=ozTYmvvLZgA"
+        }
+      ],
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "raptor-clubhouse-london-2026",
+      "brand": "The Clubhouse / Raptor Bikes",
+      "city": "1A Putney Embankment and 6 High Street Wimbledon, London, UK",
+      "type": "Physical café / cycling retail / running community hub",
+      "core_model": "Putney opened 2024; Wimbledon Oct 2026. Free weekly run and ride rituals start/end at café; Jan 31 2027 planned 12-week marathon block.",
+      "target_members": "Runners and cyclists of varied levels, coffee customers and local community.",
+      "investment_modules": [
+        "Fixed gathering point",
+        "Partner fuel",
+        "Volunteer leader development",
+        "Weekly cadence",
+        "Café/retail cross-sell"
+      ],
+      "service_mechanism": "Wednesday Friday Sunday runs; riding sessions; Strava waiver, WhatsApp changes; 12-week block planned with five pace groups, leader and fuel. Storage/showers/recovery unverified.",
+      "community_mechanism": "Free regular activity, no club fee; community member interviewed by local media became run leader; Raptor bikes and post-run café.",
+      "why_it_may_work": "Hypothesis: reciprocal movement/food occasions and member leadership create repeat visits; reported footfall is operator claim, not profit evidence.",
+      "plus5lbs_takeaway": "Partner a café/club for recurring run and ride plus in-club specialty strength; keep public event separate from paid membership.",
+      "avoid_copying": "Do not require coffee purchase or assign technical/safety responsibilities to unqualified volunteers; no claims of full locker or recovery services.",
+      "investment_decision": "Partner local sports clubs; Pilot recurring route and return class; Build safety and attendance workflow; Defer own café.",
+      "evidence_status": "Strong for addresses and timetable, medium for independent customer interview; no conversion data.",
+      "sources": [
+        {
+          "label": "Official addresses",
+          "url": "https://wearetheclubhouse.cc/pages/contact"
+        },
+        {
+          "label": "Weekly run and ride schedule",
+          "url": "https://wearetheclubhouse.cc/pages/run-and-ride-clubs"
+        },
+        {
+          "label": "12-week marathon block",
+          "url": "https://wearetheclubhouse.cc/pages/the-long-run"
+        },
+        {
+          "label": "Oct 9 independent report",
+          "url": "https://www.swlondoner.co.uk/news/09102026-cycling-cafe-business-expands-from-putney-to-wimbledon"
+        }
+      ],
+      "last_verified": "2026-12-17"
+    },
+    {
+      "id": "run-clubhouse-marathon-program-2027",
+      "brand": "Run Clubhouse — Marathon Program",
+      "city": "USA, 15 markets planned",
+      "type": "Digital club operations / grassroots partnership platform (not physical clubhouse)",
+      "core_model": "Dec 15 report: planned 150 clubs over 12 months beginning March 2027; selected clubs receive support toward co-branded race kits; fall 2026 program covered approx 25 clubs.",
+      "target_members": "Independent club organizers and runners.",
+      "investment_modules": [
+        "Organizer support",
+        "Shared branding",
+        "Application and selection",
+        "Partner reporting"
+      ],
+      "service_mechanism": "Free digital scheduling/member tools; program selection and market confirmation required.",
+      "community_mechanism": "Club leaders retain community identities; partner funding connects to race-day kit rather than one-off celebrity endorsement.",
+      "why_it_may_work": "Hypothesis: recurring organizer support may build durable partnerships; no retention or independent impact data.",
+      "plus5lbs_takeaway": "Test one co-designed four-week sports crew partnership with shared deliverables, equipment/coach support and measurement.",
+      "avoid_copying": "Do not mistake platform name for real estate; avoid unapproved logo placement, forced exclusivity or unsupported funding commitments.",
+      "investment_decision": "Partner; Pilot organizer support; Defer large sponsorship scale.",
+      "evidence_status": "Strong for announced terms; future program not delivered.",
+      "sources": [
+        {
+          "label": "Official Marathon Program",
+          "url": "https://runclubhouse.com/marathon-program"
+        },
+        {
+          "label": "Dec 15 trade report",
+          "url": "https://athletechnews.com/run-clubhouse-aims-to-fund-150-run-clubs-in-markets-across-the-us/"
+        }
+      ],
+      "last_verified": "2026-12-17"
     }
   ],
   "investment_framework": [
@@ -840,6 +1014,11 @@
     }
   ],
   "research_log": [
+    {
+      "date": "2026-12-17",
+      "title": "Curated onboarding, recovery allocation and organizer partnerships",
+      "summary": "Five new cases; training v1.2 and community v1.1. Durango opening confirmed; distinguish digital from physical clubhouse, planned from operating. No proven retention outcomes."
+    },
     {
       "date": "2026-12-14",
       "title": "Specialist training capacity and community-value research",
@@ -958,16 +1137,18 @@
           "lifetime-dupr-digital-member-product-2026",
           "lifetime-lt-social-2026",
           "third-space-battersea-studios-2026",
-          "rpt-athletic-club-weho-2027"
+          "rpt-athletic-club-weho-2027",
+          "casa-fortezza-nyc-2026",
+          "lifetime-durango-2026"
         ],
         "research_question_zh": "什么机制能让团课同时提高训练结果、固定到店节奏、教练关系与会员归属，而不依赖不断增加课量？",
         "research_question_en": "Which mechanisms let group training improve outcomes, visit rhythm, coach relationships and belonging without simply adding more classes?",
         "conclusion": {
-          "version": "v1.1",
-          "date": "2026-12-14",
+          "version": "v1.2",
+          "date": "2026-12-17",
           "status": "working_hypothesis",
-          "zh": "在 v1.0 周期进阶基础上增加两项约束：一是按店型分配专项能力，而非每店复制所有课程；二是以实际可用训练时间、教练产能和预约可兑现性作为扩容门槛。Third Space Battersea 的共享会籍双点及17店基础/3点进阶模式是机制证据；RPT 的教练内含会籍为待开业对照。尚无留存或经营因果证据。",
-          "en": "Add two constraints to v1.0: specialize capabilities across formats instead of cloning every class, and gate expansion on usable training time, coach capacity and bookable access. Battersea and the 17-club/three-specialist-site model evidence the mechanism; RPT offers a planned coaching-bundled comparison. Retention and unit economics remain unproven."
+          "zh": "在专项产能与固定教练基础上，增加产品选择与首次预约的治理：Casa Fortezza 以互补品牌与共享服务提供选择；Life Time Durango 以目标导向的入门服务降低首次体验摩擦。优先试验实际供给菜单，不承诺未上线服务。",
+          "en": "Add curated choice and onboarding governance to specialist capacity and stable coaching. Casa Fortezza offers complementary brands and shared hospitality; Durango offers goal-oriented introductory services. Test only confirmed, bookable supply."
         },
         "layers": {
           "what": [
@@ -1000,6 +1181,12 @@
               "claim_en": "RPT plans to include dedicated coaching in every membership rather than solely as an add-on.",
               "case_id": "rpt-athletic-club-weho-2027",
               "evidence": "official_planned"
+            },
+            {
+              "claim_zh": "Casa Fortezza 12月16日宣布分阶段上线；Durango 12月14日开业并提供不同入门服务。",
+              "claim_en": "Casa Fortezza announced phased launch Dec 16; Durango opened Dec 14 with modular introductory services.",
+              "case_id": "lifetime-durango-2026",
+              "evidence": "official_and_trade_reporting"
             }
           ],
           "how": [
@@ -1018,6 +1205,10 @@
             {
               "zh": "先用现有区域和跨店排课试验需求：基础课全店复制，专项课集中排期；分别记录自主训练等待、团课候补、教练工时及跨店使用。",
               "en": "Test existing floor zones and cross-club schedules first: replicate foundational classes, concentrate specialty slots, track open-gym waits, class waitlists, coach hours and cross-club use."
+            },
+            {
+              "zh": "按会员目标推荐已确认可预约的一项首次产品和下一项训练；统一前台与教练交接，记录实际完成而非赠券发放。",
+              "en": "Match one confirmed starter service and a next workout to member goals; standardize front-desk/coach handover and track completed sessions rather than vouchers."
             }
           ],
           "why": [
@@ -1129,7 +1320,9 @@
             "goldfinger-track-club-nyc-2026",
             "lifetime-dupr-digital-member-product-2026",
             "third-space-battersea-studios-2026",
-            "rpt-athletic-club-weho-2027"
+            "rpt-athletic-club-weho-2027",
+            "casa-fortezza-nyc-2026",
+            "lifetime-durango-2026"
           ],
           "counter_evidence_zh": [
             "现有来源多为品牌官方资料，缺少公开的完成率、留存和单位经济数据。",
@@ -1167,6 +1360,12 @@
             "id": "gt-q4",
             "zh": "专项课集中后，跨店使用、课满率与主馆等待时间是否共同改善？",
             "en": "After concentrating specialty classes, do cross-club use, fill and main-floor wait times improve together?",
+            "status": "open"
+          },
+          {
+            "id": "gt-q5",
+            "zh": "目标导向的首次选择是否比统一体验更能带动实际二访？",
+            "en": "Does a goal-matched starter menu outperform a uniform trial on valid second visits?",
             "status": "open"
           }
         ],
@@ -1260,6 +1459,13 @@
             "status": "working_hypothesis",
             "zh": "最值得复制的不是更多课程，而是“固定周期 + 明确进阶 + 教练反馈 + 同伴身份 + 跨运动出口”的产品链。第三空间 Strong 提供周期与进阶证据；Revive 展示训练、恢复与跑团仪式的组合；Goldfinger 展示固定训练与身份；Life Time 展示能力分层和社交层。尚无公开证据证明这些机制必然提升续费，因此应通过小规模队列实验验证。",
             "en": "The transferable pattern is not more classes but a chain of fixed cycles, visible progression, coach feedback, peer identity and cross-sport pathways. Third Space Strong evidences progression; Revive combines training, recovery and run rituals; Goldfinger shows recurring practice and identity; Life Time demonstrates ability matching and a social layer. Public evidence does not prove retention impact, so the model requires a controlled pilot."
+          },
+          {
+            "version": "v1.1",
+            "date": "2026-12-14",
+            "status": "working_hypothesis",
+            "zh": "在 v1.0 周期进阶基础上增加两项约束：一是按店型分配专项能力，而非每店复制所有课程；二是以实际可用训练时间、教练产能和预约可兑现性作为扩容门槛。Third Space Battersea 的共享会籍双点及17店基础/3点进阶模式是机制证据；RPT 的教练内含会籍为待开业对照。尚无留存或经营因果证据。",
+            "en": "Add two constraints to v1.0: specialize capabilities across formats instead of cloning every class, and gate expansion on usable training time, coach capacity and bookable access. Battersea and the 17-club/three-specialist-site model evidence the mechanism; RPT offers a planned coaching-bundled comparison. Retention and unit economics remain unproven."
           }
         ]
       },
@@ -1276,16 +1482,18 @@
         ],
         "linked_case_ids": [
           "bandit-brooklyn-wythe-2026",
-          "tracksmith-nyc-passport-2026"
+          "tracksmith-nyc-passport-2026",
+          "raptor-clubhouse-london-2026",
+          "run-clubhouse-marathon-program-2027"
         ],
         "research_question_zh": "怎样让开放社群活动形成真实运动关系和可兑现权益，而不是变成一次性曝光或折扣集合？",
         "research_question_en": "How can open community rituals produce durable sports relationships and redeemable member value instead of one-off reach or discount lists?",
         "conclusion": {
-          "version": "v1.0",
-          "date": "2026-12-14",
+          "version": "v1.1",
+          "date": "2026-12-17",
           "status": "working_hypothesis",
-          "zh": "公开参与、可持续训练和付费会员权益应分开设计。Bandit 新据点用合作咖啡与零售扩大低门槛接触；Tracksmith 的出勤护照把训练过程与赛事权益相连。+5LBS 可优先建立固定运动仪式和可核销的合作权益，避免自建复杂非训练空间。",
-          "en": "Separate public access, recurring training and paid privileges. Bandit's new hub combines partner coffee and retail; Tracksmith connects attendance with race hospitality. Test repeatable sports rituals and redeemable partner benefits before building complex non-training facilities."
+          "zh": "在公开参与与权益兑现之外，加入组织者支持：Raptor Clubhouse 的固定跑骑节奏与成员领队、Run Clubhouse 的独立社群支持计划提示可通过支持已有组织者扩大网络。品牌调查只支持需求信号，不证明留存。",
+          "en": "Add organizer enablement to recurring participation and redeemable benefits. Raptor and Run Clubhouse suggest supporting existing organizers instead of owning every community. Demand signals do not establish retention."
         },
         "layers": {
           "what": [
@@ -1300,12 +1508,22 @@
               "claim_en": "Ten stamps in Tracksmith's 100 Days passport qualify runners for race-weekend benefits.",
               "case_id": "tracksmith-nyc-passport-2026",
               "evidence": "official"
+            },
+            {
+              "claim_zh": "Raptor 两个实体点提供免费每周跑骑；Run Clubhouse 为数字平台，计划2027支持150个社群。",
+              "claim_en": "Raptor offers weekly free runs/rides at two physical hubs; digital Run Clubhouse plans support for 150 crews in 2027.",
+              "case_id": "raptor-clubhouse-london-2026",
+              "evidence": "official_and_local_reporting"
             }
           ],
           "how": [
             {
               "zh": "每周固定训练入口，完成后盖章；开放活动与付费课程分别核销；合作方以明确权益、有效期、容量和责任人履约。",
               "en": "Schedule a weekly training ritual, record completed attendance; separate open-event and paid-class redemption; define partner entitlement, expiry, capacity and owner."
+            },
+            {
+              "zh": "招募已有组织者共同设计固定课程与跑骑活动；书面约定职责、权益、品牌露出和安全，分别统计公开参与与会员复访。",
+              "en": "Co-design recurring classes and outings with existing organizers; document responsibilities, entitlement, branding and safety; track public participation and member repeats separately."
             }
           ],
           "why": [
@@ -1319,12 +1537,27 @@
               "counter": [
                 "未公开参与者留存；奖励可能只吸引赠品需求，不能推断增量。"
               ]
+            },
+            {
+              "hypothesis_zh": "支持组织者可能比一次性达人合作带来更多持续参与。",
+              "hypothesis_en": "Supporting organizers may drive more recurring participation than one-off creator activations.",
+              "support": [
+                "raptor-clubhouse-london-2026",
+                "run-clubhouse-marathon-program-2027"
+              ],
+              "counter": [
+                "没有独立留存数据；未来资助计划未交付。"
+              ]
             }
           ],
           "what_if": [
             {
               "zh": "四周 +5 PASS：每周一次真实训练，第四次获得下阶段训练体验或合作运动活动优先预约；无需竞技排名。",
               "en": "Four-week +5 PASS: record one actual workout weekly; the fourth unlocks a next-stage trial or priority reservation, without competition rankings."
+            },
+            {
+              "zh": "CREW RESIDENCY：4周固定专项团课+合作跑骑，结营联合活动；合作方保留自身身份。",
+              "en": "CREW RESIDENCY: four weeks of specialty classes and partner runs/rides, culminating in a joint session; partners retain identity."
             }
           ],
           "application": [
@@ -1369,7 +1602,9 @@
         "evidence": {
           "supporting_case_ids": [
             "bandit-brooklyn-wythe-2026",
-            "tracksmith-nyc-passport-2026"
+            "tracksmith-nyc-passport-2026",
+            "raptor-clubhouse-london-2026",
+            "run-clubhouse-marathon-program-2027"
           ],
           "counter_evidence_zh": [
             "Bandit 新址固定活动频率、储物及用户实际满意度尚待核实。",
@@ -1385,6 +1620,12 @@
             "id": "com-q1",
             "zh": "可兑现的训练权益是否比单次实物奖励带来更多有效复访？",
             "en": "Do redeemable training privileges drive more valid return visits than a one-off gift?",
+            "status": "open"
+          },
+          {
+            "id": "com-q2",
+            "zh": "合作社群组织者长期驻场能否比单次邀约增加合格新客复访？",
+            "en": "Does recurring organizer residency outperform one-off invitations on qualified prospect return?",
             "status": "open"
           }
         ],
@@ -1428,11 +1669,89 @@
             ],
             "decision_rule_zh": "与同期常规首访比较，观察成熟D7和D30；若核销、容量和护栏可接受，再扩展。",
             "decision_rule_en": "Compare matured D7/D30 cohorts with routine onboarding; expand only if fulfillment, capacity and guardrails are acceptable."
+          },
+          {
+            "id": "exp-com-1217",
+            "title_zh": "CREW RESIDENCY｜运动社群共建",
+            "title_en": "CREW RESIDENCY | organizer partnership",
+            "status": "proposed_not_executed",
+            "formats": [
+              "standard",
+              "plus",
+              "flagship_1788"
+            ],
+            "audience_zh": "已具固定节奏的跑骑社群与目标新客",
+            "audience_en": "Existing running/cycling crews and qualified prospects",
+            "duration": "4 weeks",
+            "cohort_size": "Approved safe capacity",
+            "steps_zh": [
+              "T-7确认组织者、教练资质、路线和雨天替代；书面明确合作权益",
+              "每周1次店内专项课，合作方组织店外运动；邀请成员自愿预约",
+              "第4周联合活动与反馈；成熟队列复盘"
+            ],
+            "steps_en": [
+              "Confirm organizer, coaches, route, fallback and written entitlements",
+              "Weekly in-club specialty class and partner-led outdoor session; voluntary bookings",
+              "Week four joint session and matured-cohort review"
+            ],
+            "success_metrics": [
+              "D30 repeat participation",
+              "qualified D7 valid revisit",
+              "partner fulfillment"
+            ],
+            "guardrails": [
+              "safety",
+              "coach load",
+              "consent",
+              "capacity",
+              "no forced purchase"
+            ],
+            "decision_rule_zh": "与常规招募比较成熟队列且履约、安全、容量可控才扩大；未执行。",
+            "decision_rule_en": "Expand only with better matured-cohort signal and acceptable fulfillment, safety and capacity; not executed."
+          }
+        ],
+        "conclusion_history": [
+          {
+            "version": "v1.0",
+            "date": "2026-12-14",
+            "status": "working_hypothesis",
+            "zh": "公开参与、可持续训练和付费会员权益应分开设计。Bandit 新据点用合作咖啡与零售扩大低门槛接触；Tracksmith 的出勤护照把训练过程与赛事权益相连。+5LBS 可优先建立固定运动仪式和可核销的合作权益，避免自建复杂非训练空间。",
+            "en": "Separate public access, recurring training and paid privileges. Bandit's new hub combines partner coffee and retail; Tracksmith connects attendance with race hospitality. Test repeatable sports rituals and redeemable partner benefits before building complex non-training facilities."
           }
         ]
       }
     ],
     "learning_log": [
+      {
+        "date": "2026-12-17",
+        "run_id": "radar-2026-12-17",
+        "topic_id": "community-value-network-v1",
+        "delta_type": "new_evidence_and_revision",
+        "added_zh": [
+          "Casa Fortezza多品牌策展及分阶段交付",
+          "Durango已开业及目标导向入门",
+          "Canary Wharf泳池改恢复空间及共享会籍替代",
+          "Raptor实体据点与Run Clubhouse独立组织者支持；团课v1.2、社群v1.1"
+        ],
+        "added_en": [
+          "Casa Fortezza phased multi-brand curation",
+          "Durango open with starter service menu",
+          "Canary Wharf planned recovery reallocation with nearby swim substitute",
+          "Raptor physical hub and Run Clubhouse organizer support; training v1.2 and community v1.1"
+        ],
+        "corrected_zh": [
+          "Durango已于12/14开业；Bryant Park现计划12/30，Brooklyn Tower现计划2027/1/6。"
+        ],
+        "corrected_en": [
+          "Durango opened Dec 14; Bryant Park now planned Dec 30, Brooklyn Tower Jan 6 2027."
+        ],
+        "no_change_zh": [
+          "Equinox Pacific Palisades计划12/15重开但官方营业状态未确认；国内品牌未获足够新证据；Bandit新址常态节奏未核实。"
+        ],
+        "no_change_en": [
+          "Equinox Palisades reopening not verified; no sufficient domestic updates; new Bandit cadence unverified."
+        ]
+      },
       {
         "date": "2026-12-14",
         "run_id": "radar-2026-12-14",
